@@ -33,4 +33,23 @@
 ### 🚀 Projects & Stars
 
 <p align="center">
-  <a href="
+  <a href="https://github.com/vibecoder-cc/self-bot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vibecoder-cc&repo=self-bot&theme=github_dark&hide_border=true&bg_color=0d1117" alt="self-bot" />
+  </a>
+  <a href="https://github.com/vibecoder-cc/bot-dc">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vibecoder-cc&repo=bot-dc&theme=github_dark&hide_border=true&bg_color=0d1117" alt="bot-dc" />
+  </a>
+</p>
+
+* **[MineCheck](https://lepy.netlify.app/)** — Bulk username availability checker for Minecraft, Roblox, GitHub, and Lichess with rate-limit handling and CSV/TXT export.
+
+> Want to see everything? Check out **[all my repositories](https://github.com/vibecoder-cc?tab=repositories)**.
+
+---
+
+### 🔗 Connect With Me
+
+* **MineCheck:** [lepy.netlify.app](https://lepy.netlify.app/)
+* **GitHub:** [github.com/vibecoder-cc](https://github.com/vibecoder-cc)
+* **Bio Link:** [guns.lol/tpa](https://guns.lol/tpa)
+* **Discord:** [discord.gg/2ms](https://discord.gg/2ms)
