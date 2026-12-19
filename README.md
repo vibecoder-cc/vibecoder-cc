@@ -1,15 +1,3 @@
 <p align="center">
-  <img src="./assets/logo.png" alt="Logo" width="180" />
+  <img src="https://i.pinimg.com/736x/76/97/ee/7697ee50532823f7d2454f0a4dfaeade.jpg" alt="Profile Banner" width="100%" />
 </p>
-
-# Dein Name / Projekt
-
-<p align="center">
-  <a href="https://dein-link.example">
-    <img src="./assets/banner.png" alt="Banner" width="100%" />
-  </a>
-</p>
-
-## Apps & Services
-- **Projekt A** – kurze Beschreibung
-- **Projekt B** – kurze Beschreibung
