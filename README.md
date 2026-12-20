@@ -3,7 +3,7 @@
 
   <br /><br />
 
-  <h1>mowgli</h1>
+  <h1>s e y l a</h1>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=E6EDF3&center=true&vCenter=true&width=460&lines=vibecoder-cc;python+%C2%B7+automation+%C2%B7+web+tools;discord+bots+%26+clean+utilities" alt="Typing SVG" />
 
